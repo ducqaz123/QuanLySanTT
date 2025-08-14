@@ -1,0 +1,5 @@
+DANH SACH TAT CA CAC SAN
+ID   LOAI SAN       DIEN TICH      MAT SAN        MAI/SUCCHUA/DH      CHAT LUONG     GIA THUE  TRANG THAI     
+FB1  football       100            nhan tao       10                  tot            200000    con trong      
+VL1  volleyball     100            nen go         co                  trung binh     130000    con trong      
+TN1  tenis          100            nen go         khong               tot            150000    con trong      
